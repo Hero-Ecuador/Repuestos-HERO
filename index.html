@@ -727,7 +727,7 @@
   }
 
   function validatePage1() {
-    const required = ["centro", "numeroOT", "clienteNombre", "clienteCedula", "clienteTelefono", "clienteDireccion", "motoModelo", "motoPlaca", "motoAnio", "motoKm", "motoChasis", "motoMotor"];
+    const required = ["centro", "numeroOT", "clienteNombre", "clienteCedula", "clienteTelefono", "clienteDireccion", "motoModelo", "motoPlaca", "motoAnio", "motoKm","fechaFacturacion", "motoChasis", "motoMotor"];
     for (const id of required) {
       const el = document.getElementById(id);
       if (!el.value) {
